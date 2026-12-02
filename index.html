@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Belajar Sistem Pencernaan Manusia</title>
+<style>
+:root{--ink:#203047;--muted:#5d6b7d;--blue:#2463a6;--teal:#159a91;--gold:#f4b942;--paper:#f4f8fc;--line:#dce6f0}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--paper);color:var(--ink);line-height:1.65}
+header{background:linear-gradient(120deg,#174b7a,#159a91);color:white;padding:42px 20px 34px;text-align:center}
+header .tag{display:inline-block;background:#ffffff24;border:1px solid #ffffff55;padding:5px 13px;border-radius:20px;font-size:13px}
+h1{font-size:clamp(27px,5vw,42px);margin:12px 0 5px}header p{margin:0 auto;max-width:700px;color:#eaf7ff}
+nav{position:sticky;top:0;z-index:5;background:#fff;box-shadow:0 2px 10px #18324b12;display:flex;justify-content:center;gap:8px;flex-wrap:wrap;padding:10px}
+nav a{color:var(--blue);text-decoration:none;font-weight:bold;font-size:14px;padding:7px 12px;border-radius:20px}nav a:hover{background:#eaf3fc}
+main{max-width:1050px;margin:26px auto;padding:0 17px}.intro{background:white;border:1px solid var(--line);border-radius:18px;padding:22px;margin-bottom:22px}
+section{scroll-margin-top:90px;background:white;border:1px solid var(--line);border-radius:18px;padding:24px;margin:22px 0;box-shadow:0 5px 18px #23415b08}
+h2{margin:0 0 14px;color:#174b7a;font-size:25px}h3{color:#176c72;margin:0 0 6px;font-size:18px}
+.lead{color:var(--muted);margin-top:-5px}.organ-grid,.disease-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:13px}
+.card{background:#f8fbfe;border:1px solid var(--line);border-radius:13px;padding:15px}
+.num{display:inline-grid;place-items:center;width:29px;height:29px;border-radius:50%;background:#dceeff;color:#174b7a;font-weight:bold;margin-right:7px}
+.process{display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;background:#eaf7f5;padding:15px;border-radius:12px;margin:15px 0}
+.process span{background:white;border:1px solid #b9e2dc;border-radius:20px;padding:7px 12px;font-weight:bold;color:#176c72}
+.process b{color:#7a8c9d}
+.note{border-left:4px solid var(--gold);background:#fff8e8;padding:12px 15px;border-radius:7px;margin-top:14px}
+.quiz-question{padding:15px;border:1px solid var(--line);border-radius:13px;margin:13px 0;background:#fbfdff}
+.quiz-question p{font-weight:bold;margin:0 0 9px}.quiz-question label{display:block;padding:5px 8px;border-radius:7px;cursor:pointer}.quiz-question label:hover{background:#edf5fc}
+button{border:0;background:var(--blue);color:white;padding:11px 19px;border-radius:9px;font-weight:bold;font-size:15px;cursor:pointer;margin:8px 7px 0 0}button:hover{filter:brightness(1.1)}button.secondary{background:#63758a}
+#result{display:none;margin-top:18px;padding:17px;border-radius:12px;background:#eaf7f5;border:1px solid #b9e2dc}
+.feedback{font-size:14px;margin-top:6px}.correct{color:#087c50;font-weight:bold}.wrong{color:#c13d3d;font-weight:bold}
+footer{text-align:center;color:var(--muted);padding:25px;font-size:13px}
+@media(max-width:600px){section{padding:18px}.intro{padding:18px}nav a{font-size:12px;padding:6px 8px}}
+</style>
+</head>
+<body>
+<header>
+ <span class="tag">IPA SMP • Materi Pembelajaran</span>
+ <h1>Sistem Pencernaan Manusia</h1>
+ <p>Mengenal organ pencernaan, proses perjalanan makanan, serta gangguan dan penyakit pada sistem pencernaan.</p>
+</header>
+<nav>
+ <a href="#pengantar">Pengantar</a><a href="#organ">Organ Pencernaan</a><a href="#penyakit">Gangguan & Penyakit</a><a href="#kuis">Kuis Interaktif</a>
+</nav>
+<main>
+<div class="intro" id="pengantar">
+ <h2>🍎 Apa itu sistem pencernaan?</h2>
+ <p>Sistem pencernaan adalah kumpulan organ yang bekerja sama untuk mengolah makanan menjadi zat-zat sederhana agar dapat diserap dan digunakan oleh tubuh. Proses pencernaan meliputi pencernaan mekanis (penghancuran makanan secara fisik) dan pencernaan kimiawi (penguraian makanan dengan bantuan enzim).</p>
+ <div class="process"><span>Mulut</span><b>→</b><span>Kerongkongan</span><b>→</b><span>Lambung</span><b>→</b><span>Usus halus</span><b>→</b><span>Usus besar</span><b>→</b><span>Rektum & anus</span></div>
+ <div class="note"><b>Ingat!</b> Hati, pankreas, dan kantung empedu merupakan organ bantu pencernaan. Organ-organ ini membantu proses pencernaan, meskipun makanan tidak melewatinya.</div>
+</div>
+
+<section id="organ">
+ <h2>1. Organ-organ Pencernaan dan Fungsinya</h2>
+ <p class="lead">Perhatikan urutan organ yang dilewati makanan dan fungsi setiap organ berikut.</p>
+ <div class="organ-grid">
+  <article class="card"><h3><span class="num">1</span>Mulut</h3><p>Makanan dikunyah oleh gigi dan dicampur dengan air liur. Air liur mengandung enzim amilase yang mulai memecah zat tepung (amilum) menjadi gula yang lebih sederhana.</p></article>
+  <article class="card"><h3><span class="num">2</span>Kerongkongan (esofagus)</h3><p>Menyalurkan makanan dari mulut menuju lambung dengan gerakan peristaltik, yaitu gerakan meremas dan mendorong secara bergelombang.</p></article>
+  <article class="card"><h3><span class="num">3</span>Lambung</h3><p>Mengaduk makanan dan mencampurnya dengan getah lambung. Asam klorida (HCl) membantu membunuh banyak mikroorganisme, sedangkan enzim pepsin membantu memecah protein.</p></article>
+  <article class="card"><h3><span class="num">4</span>Usus halus</h3><p>Tempat sebagian besar pencernaan kimiawi dan penyerapan zat makanan. Dindingnya memiliki jonjot usus (vili) yang memperluas permukaan penyerapan.</p></article>
+  <article class="card"><h3><span class="num">5</span>Usus besar</h3><p>Menyerap air dan beberapa mineral dari sisa makanan. Bakteri baik di dalamnya membantu proses penguraian sisa makanan dan pembentukan feses.</p></article>
+  <article class="card"><h3><span class="num">6</span>Rektum dan anus</h3><p>Rektum menyimpan feses sementara. Anus merupakan tempat keluarnya feses dari tubuh.</p></article>
+ </div>
+ <h3 style="margin-top:22px">Organ bantu pencernaan</h3>
+ <div class="organ-grid">
+  <article class="card"><h3>Hati</h3><p>Menghasilkan cairan empedu yang membantu proses pencernaan lemak.</p></article>
+  <article class="card"><h3>Kantung empedu</h3><p>Menyimpan dan memekatkan cairan empedu, lalu melepaskannya ke usus halus.</p></article>
+  <article class="card"><h3>Pankreas</h3><p>Menghasilkan getah pankreas yang mengandung enzim untuk membantu mencerna karbohidrat, protein, dan lemak.</p></article>
+ </div>
+ <div class="note"><b>Perbedaan penting:</b> Penyerapan sari-sari makanan terutama terjadi di usus halus, sedangkan penyerapan air dari sisa makanan terutama terjadi di usus besar.</div>
+</section>
+
+<section id="penyakit">
+ <h2>2. Gangguan dan Penyakit pada Sistem Pencernaan</h2>
+ <p class="lead">Gangguan pencernaan dapat disebabkan oleh infeksi, pola makan, kebersihan, atau fungsi organ yang terganggu.</p>
+ <div class="disease-grid">
+  <article class="card"><h3>Diare</h3><p>Buang air besar lebih sering dengan tinja encer. Dapat disebabkan infeksi atau makanan/minuman yang tercemar. Diare dapat menyebabkan tubuh kehilangan banyak cairan.</p></article>
+  <article class="card"><h3>Konstipasi (sembelit)</h3><p>Kesulitan buang air besar atau frekuensi buang air besar berkurang. Dapat berkaitan dengan kurang serat, kurang minum, atau kurang aktivitas fisik.</p></article>
+  <article class="card"><h3>Gastritis (maag)</h3><p>Peradangan pada lapisan lambung. Dapat menimbulkan nyeri atau rasa tidak nyaman di perut bagian atas, mual, dan kembung.</p></article>
+  <article class="card"><h3>GERD</h3><p>Naiknya isi lambung ke kerongkongan sehingga dapat menimbulkan rasa panas di dada atau rasa asam di mulut.</p></article>
+  <article class="card"><h3>Apendisitis</h3><p>Peradangan pada apendiks (umbai cacing), yaitu bagian kecil yang menempel pada usus besar. Kondisi ini memerlukan pemeriksaan tenaga kesehatan.</p></article>
+  <article class="card"><h3>Keracunan makanan</h3><p>Gangguan akibat makanan atau minuman yang mengandung kuman atau zat berbahaya. Gejalanya dapat berupa mual, muntah, sakit perut, dan diare.</p></article>
+  <article class="card"><h3>Hepatitis</h3><p>Peradangan hati yang dapat disebabkan oleh virus dan faktor lainnya. Beberapa jenis hepatitis dapat menular melalui jalur tertentu.</p></article>
+  <article class="card"><h3>Ulkus peptikum (tukak)</h3><p>Luka pada lapisan lambung atau bagian awal usus halus. Salah satu penyebabnya adalah infeksi bakteri <i>Helicobacter pylori</i>.</p></article>
+ </div>
+ <div class="note"><b>Menjaga kesehatan pencernaan:</b> cuci tangan sebelum makan, konsumsi makanan bergizi dan berserat, minum air yang cukup, menjaga kebersihan makanan, serta membiasakan aktivitas fisik.</div>
+</section>
+
+<section id="kuis">
+ <h2>3. Kuis Interaktif</h2>
+ <p class="lead">Pilih satu jawaban yang paling tepat untuk setiap soal, kemudian tekan tombol <b>Periksa Jawaban</b>. Hasil dan pembahasan singkat akan muncul secara langsung.</p>
+ <form id="quizForm">
+  <div class="quiz-question" data-answer="b" data-explain="Mulut melakukan pencernaan mekanis melalui gigi dan memulai pencernaan kimiawi amilum dengan enzim amilase.">
+   <p>1. Organ tempat makanan pertama kali mengalami pencernaan adalah ....</p>
+   <label><input type="radio" name="q1" value="a"> a. Lambung</label><label><input type="radio" name="q1" value="b"> b. Mulut</label><label><input type="radio" name="q1" value="c"> c. Usus halus</label><label><input type="radio" name="q1" value="d"> d. Kerongkongan</label>
+  </div>
+  <div class="quiz-question" data-answer="c" data-explain="Gerak peristaltik pada kerongkongan mendorong makanan menuju lambung.">
+   <p>2. Gerakan meremas dan mendorong makanan di kerongkongan disebut ....</p>
+   <label><input type="radio" name="q2" value="a"> a. Difusi</label><label><input type="radio" name="q2" value="b"> b. Respirasi</label><label><input type="radio" name="q2" value="c"> c. Peristaltik</label><label><input type="radio" name="q2" value="d"> d. Filtrasi</label>
+  </div>
+  <div class="quiz-question" data-answer="a" data-explain="Usus halus memiliki jonjot usus yang memperluas permukaan sehingga penyerapan zat makanan berlangsung efektif.">
+   <p>3. Penyerapan sebagian besar sari-sari makanan terjadi di ....</p>
+   <label><input type="radio" name="q3" value="a"> a. Usus halus</label><label><input type="radio" name="q3" value="b"> b. Kerongkongan</label><label><input type="radio" name="q3" value="c"> c. Lambung</label><label><input type="radio" name="q3" value="d"> d. Anus</label>
+  </div>
+  <div class="quiz-question" data-answer="d" data-explain="Usus besar menyerap air dari sisa makanan sebelum sisa tersebut dikeluarkan sebagai feses.">
+   <p>4. Organ yang berperan penting dalam penyerapan air dari sisa makanan adalah ....</p>
+   <label><input type="radio" name="q4" value="a"> a. Mulut</label><label><input type="radio" name="q4" value="b"> b. Lambung</label><label><input type="radio" name="q4" value="c"> c. Pankreas</label><label><input type="radio" name="q4" value="d"> d. Usus besar</label>
+  </div>
+  <div class="quiz-question" data-answer="b" data-explain="Hati menghasilkan empedu yang membantu pencernaan lemak dengan memecah lemak menjadi butiran kecil (emulsifikasi).">
+   <p>5. Organ yang menghasilkan cairan empedu adalah ....</p>
+   <label><input type="radio" name="q5" value="a"> a. Pankreas</label><label><input type="radio" name="q5" value="b"> b. Hati</label><label><input type="radio" name="q5" value="c"> c. Lambung</label><label><input type="radio" name="q5" value="d"> d. Usus besar</label>
+  </div>
+  <div class="quiz-question" data-answer="c" data-explain="Diare ditandai buang air besar lebih sering dengan tinja encer dan dapat menyebabkan kehilangan cairan.">
+   <p>6. Gangguan pencernaan yang ditandai dengan buang air besar encer dan lebih sering disebut ....</p>
+   <label><input type="radio" name="q6" value="a"> a. Konstipasi</label><label><input type="radio" name="q6" value="b"> b. Gastritis</label><label><input type="radio" name="q6" value="c"> c. Diare</label><label><input type="radio" name="q6" value="d"> d. Hepatitis</label>
+  </div>
+  <div class="quiz-question" data-answer="a" data-explain="Konstipasi atau sembelit dapat berkaitan dengan kurangnya asupan serat dan cairan.">
+   <p>7. Kesulitan buang air besar disebut ....</p>
+   <label><input type="radio" name="q7" value="a"> a. Konstipasi</label><label><input type="radio" name="q7" value="b"> b. Diare</label><label><input type="radio" name="q7" value="c"> c. GERD</label><label><input type="radio" name="q7" value="d"> d. Hepatitis</label>
+  </div>
+  <div class="quiz-question" data-answer="d" data-explain="Pankreas menghasilkan getah yang mengandung enzim untuk membantu mencerna karbohidrat, protein, dan lemak.">
+   <p>8. Organ bantu pencernaan yang menghasilkan getah berisi berbagai enzim pencernaan adalah ....</p>
+   <label><input type="radio" name="q8" value="a"> a. Rektum</label><label><input type="radio" name="q8" value="b"> b. Kerongkongan</label><label><input type="radio" name="q8" value="c"> c. Anus</label><label><input type="radio" name="q8" value="d"> d. Pankreas</label>
+  </div>
+  <div class="quiz-question" data-answer="b" data-explain="Gastritis adalah peradangan pada lapisan lambung.">
+   <p>9. Peradangan pada lapisan lambung dikenal dengan istilah ....</p>
+   <label><input type="radio" name="q9" value="a"> a. Apendisitis</label><label><input type="radio" name="q9" value="b"> b. Gastritis</label><label><input type="radio" name="q9" value="c"> c. Konstipasi</label><label><input type="radio" name="q9" value="d"> d. Diare</label>
+  </div>
+  <div class="quiz-question" data-answer="c" data-explain="Mencuci tangan dan menjaga kebersihan makanan membantu mencegah masuknya kuman penyebab gangguan pencernaan.">
+   <p>10. Salah satu kebiasaan yang membantu menjaga kesehatan sistem pencernaan adalah ....</p>
+   <label><input type="radio" name="q10" value="a"> a. Jarang minum air</label><label><input type="radio" name="q10" value="b"> b. Tidak mencuci tangan sebelum makan</label><label><input type="radio" name="q10" value="c"> c. Mencuci tangan sebelum makan</label><label><input type="radio" name="q10" value="d"> d. Selalu menghindari sayuran</label>
+  </div>
+  <button type="button" onclick="checkAnswers()">Periksa Jawaban</button>
+  <button type="reset" class="secondary" onclick="resetQuiz()">Ulangi Kuis</button>
+ </form>
+ <div id="result" aria-live="polite"></div>
+</section>
+</main>
+<footer>Media belajar IPA • Sistem Pencernaan Manusia</footer>
+<script>
+function checkAnswers(){
+ const questions=[...document.querySelectorAll('.quiz-question')];let score=0,answered=0;
+ questions.forEach((q,i)=>{
+  const chosen=q.querySelector('input:checked');const old=q.querySelector('.feedback');if(old)old.remove();
+  const feedback=document.createElement('div');feedback.className='feedback';
+  if(!chosen){feedback.innerHTML='<span class="wrong">Belum dijawab.</span> ';feedback.innerHTML+=q.dataset.explain;}
+  else{answered++;if(chosen.value===q.dataset.answer){score++;feedback.innerHTML='<span class="correct">Benar!</span> '+q.dataset.explain;}else{const answer=q.querySelector('input[value="'+q.dataset.answer+'"]').parentElement.textContent.trim();feedback.innerHTML='<span class="wrong">Belum tepat.</span> Jawaban yang benar: <b>'+answer+'</b>. '+q.dataset.explain;}}
+  q.appendChild(feedback);
+ });
+ const result=document.getElementById('result');result.style.display='block';
+ result.innerHTML='<h3>Hasil Kuis</h3><p><b>Skor: '+score+' dari '+questions.length+'</b> ('+(score*10)+'/100)</p><p>Soal terjawab: '+answered+' dari '+questions.length+'. '+(score===10?'Hebat! Semua jawaban benar.':score>=7?'Bagus! Pelajari kembali soal yang belum tepat.':'Ayo baca kembali materi, lalu coba kuis sekali lagi.')+'</p>';
+ result.scrollIntoView({behavior:'smooth',block:'nearest'});
+}
+function resetQuiz(){setTimeout(()=>{document.querySelectorAll('.feedback').forEach(x=>x.remove());const r=document.getElementById('result');r.style.display='none';r.innerHTML='';},0);}
+</script>
+</body>
+</html>
